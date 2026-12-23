@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SEXtinction | Simon's Arcade</title>
+  <meta name="description" content="A puzzle platformer where you control two characters at once with the same keys. Use the level and its portals to bring the pair together.">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../play.js"></script>
+  <script src="../touch.js"></script>
+  <script src="../mobile.js"></script>
+  <script src="../ruffle/ruffle.js"></script>
+</head>
+<body>
+<main>
+  <p><a href="../">← All games</a></p>
+  <h1>SEXtinction</h1>
+  <p>A puzzle platformer where you control two characters at once with the same keys. Use the level and its portals to bring the pair together.</p>
+  <button type="button" class="enter-mobile touch-only">⛶ Enter mobile mode</button>
+  <div class="stage">
+    <button type="button" class="exit-mobile">✕ Exit mobile mode</button>
+    <div id="game" data-swf="sextinction.swf" style="--ratio: 1.75; aspect-ratio: 700 / 400">Loading…</div>
+    <div class="pad">
+      <div class="dpad">
+        <button type="button" tabindex="-1" data-key="ArrowLeft" aria-label="Left">◀</button>
+        <button type="button" tabindex="-1" data-key="ArrowRight" aria-label="Right">▶</button>
+      </div>
+      <div class="face">
+        <button type="button" tabindex="-1" class="y" data-key="ArrowUp" aria-label="Kill">Y<small>Kill</small></button>
+        <button type="button" tabindex="-1" class="a" data-key="Space" aria-label="Jump">A<small>Jump</small></button>
+      </div>
+    </div>
+  </div>
+  <p class="note keys-only">Click the game once if it doesn't respond to the keys.</p>
+  <p class="note touch-only">Tap the game to use its menus and choose a planet. <span class="portrait-only">Use "Enter mobile mode" to play sideways in full screen.</span></p>
+  <table>
+    <tr><th>Control</th><th>Touch</th><th>Action</th></tr>
+    <tr><td>Mouse click</td><td>Tap the game</td><td>Use the menus and choose a planet</td></tr>
+    <tr><td>← →</td><td>◀ ▶</td><td>Move</td></tr>
+    <tr><td>Space</td><td>A</td><td>Jump</td></tr>
+    <tr><td>↑</td><td>Y</td><td>Kills your character, so avoid it</td></tr>
+  </table>
+</main>
+</body>
+</html>

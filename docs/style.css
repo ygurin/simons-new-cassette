@@ -1,0 +1,80 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0d12; color: #e8eaf0; font: 17px/1.55 system-ui, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 32px 20px 56px; }
+h1 { margin: 0 0 8px; line-height: 1.2; }
+h2 { margin: 0 0 8px; }
+p { margin: 0 0 16px; }
+a { color: #6db3ff; }
+a:focus-visible { outline: 3px solid #6db3ff; outline-offset: 3px; }
+.dedication { margin: 12px 0 24px; padding: 2px 0 2px 14px; border-left: 2px solid #ffd34d; color: #c3c9d6; font: italic 16px/1.5 Georgia, "Noto Serif", serif; }
+.games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 24px; margin: 28px 0; }
+.card { display: block; padding: 16px; border: 1px solid #2b3140; border-radius: 10px; background: #141822; color: inherit; text-decoration: none; }
+.card:hover { border-color: #6db3ff; }
+.card img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #000; margin-bottom: 14px; }
+.card p { margin: 0 0 12px; }
+.play { color: #6db3ff; font-weight: 600; }
+#game { width: 100%; margin: 20px 0; background: #000; }
+#game ruffle-player { display: block; width: 100%; height: 100%; }
+table { border-collapse: collapse; margin-bottom: 20px; }
+th, td { padding: 6px 28px 6px 0; border-bottom: 1px solid #2b3140; text-align: left; }
+.note { color: #a6adbd; font-size: 15px; }
+
+/* On-screen controller: only shown when touch is the main way to use the device */
+.pad { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  main { padding: 20px 12px 40px; }
+  #game { margin: 12px 0; }
+  .pad { display: contents; }
+  .stage { display: grid; margin-bottom: 16px; grid-template: "game game" auto "dpad face" auto / 1fr auto; align-items: center; }
+  .stage #game { grid-area: game; }
+  .dpad { grid-area: dpad; display: flex; gap: 10px; }
+  /* Diamond layout: --s is the button size, --d the distance between button centres */
+  .face { --s: 64px; --d: 52px; grid-area: face; position: relative; width: calc(var(--s) + 2 * var(--d)); height: calc(var(--s) + 2 * var(--d)); }
+  .face.no-y { height: calc(var(--s) + var(--d)); }
+  .pad button { width: 68px; height: 68px; padding: 0; border: 2px solid #3a4256; border-radius: 14px; background: #1c2230; color: #e8eaf0; font: 700 24px/1 system-ui, sans-serif; }
+  .dpad, .face, .pad button { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+  .pad .face button { position: absolute; width: var(--s); height: var(--s); border-radius: 50%; border-color: var(--c); color: var(--c); font-size: 22px; }
+  .face small { display: block; margin-top: 4px; color: #e8eaf0; font-size: 11px; font-weight: 500; }
+  .a { left: var(--d); bottom: 0; --c: #5fd068; }
+  .b { right: 0; bottom: var(--d); --c: #ff6b6b; }
+  .x { left: 0; bottom: var(--d); --c: #6db3ff; }
+  .y { left: var(--d); top: 0; --c: #ffd34d; }
+  .pad button.pressed { background: #46506a; transform: scale(0.94); }
+}
+/* Phone held sideways: controls on either side of the game */
+@media (hover: none) and (pointer: coarse) and (orientation: landscape) and (max-height: 560px) {
+  main { max-width: none; }
+  .stage { grid-template: "dpad game face" auto / auto minmax(0, 1fr) auto; gap: 10px; }
+  .stage #game { max-width: calc((100vh - 16px) * 1.75); justify-self: center; margin: 0; }
+  .dpad { gap: 6px; }
+  .pad button { width: 60px; height: 60px; }
+  .face { --s: 58px; --d: 46px; }
+  .portrait-only { display: none; }
+}
+.touch-only { display: none; }
+@media (hover: none) and (pointer: coarse) { .touch-only { display: revert; } .keys-only { display: none; } }
+
+/* Mobile mode: see mobile.js */
+.exit-mobile { display: none; }
+.enter-mobile, .exit-mobile { border: 1px solid #6db3ff; border-radius: 10px; background: #1c2230; color: #e8eaf0; font: 600 16px/1.2 system-ui, sans-serif; touch-action: manipulation; }
+.enter-mobile { width: 100%; padding: 14px; }
+.no-scroll { overflow: hidden; }
+.stage.mobile-mode { position: fixed; inset: 0; z-index: 10; margin: 0; padding: 8px 12px; background: #0b0d12; align-content: center; }
+.stage.mobile-mode #game { margin: 0; }
+.mobile-mode .exit-mobile { display: block; position: absolute; top: 10px; left: 12px; width: 126px; padding: 9px 4px; border-color: #3a4256; font-size: 13px; }
+@media (orientation: landscape) {
+  .stage.mobile-mode { grid-template: "dpad game face" 100% / auto minmax(0, 1fr) auto; gap: 10px; }
+  .stage.mobile-mode #game { max-width: calc((100vh - 16px) * var(--ratio)); justify-self: center; }
+  /* Low enough for thumbs, and clear of the exit button */
+  .mobile-mode .dpad, .mobile-mode .face { align-self: end; margin-bottom: 28px; }
+}
+/* Sideways: bring the controls in towards the centre. They overlap the game a little, so make them see-through. */
+@media (orientation: landscape) {
+  .mobile-mode .dpad, .mobile-mode .face { --in: 80px; z-index: 1; transform: translateX(var(--in)); }
+  .mobile-mode .face { transform: translateX(calc(-1 * var(--in))); }
+  /* Let taps between the buttons reach the game underneath */
+  .mobile-mode .dpad, .mobile-mode .face { pointer-events: none; }
+  .mobile-mode .pad button { pointer-events: auto; background: rgb(28 34 48 / 0.55); }
+  .mobile-mode .pad button.pressed { background: rgb(70 80 106 / 0.8); }
+}

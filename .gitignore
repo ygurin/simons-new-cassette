@@ -1,0 +1,6 @@
+# macOS metadata
+.DS_Store
+._*
+
+# 60 MB Flash project file: over GitHub's recommended 50 MB, so kept locally only
+*.fla
