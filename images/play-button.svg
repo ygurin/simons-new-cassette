@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="Play Simon's Arcade">
+  <rect x="1" y="1" width="258" height="54" rx="12" fill="#1f6feb" stroke="#6db3ff" stroke-width="2"/>
+  <path d="M30 18 L30 38 L47 28 Z" fill="#fff"/>
+  <text x="60" y="34.5" fill="#fff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" textLength="172" lengthAdjust="spacingAndGlyphs">Play Simon's Arcade</text>
+</svg>

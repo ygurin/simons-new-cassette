@@ -2,10 +2,11 @@
 
 A collection of two flash games my friend Simon made during his years in college, gathered in one place so they can be played and enjoyed again.
 
-| Game | Year | Play |
-|---|---|---|
-| [33MHz](#33mhz) | 2010 | [▶ Play now](https://ygurin.github.io/simons-arcade/33mhz/) |
-| [SEXtinction](#sextinction) | 2011 | [▶ Play now](https://ygurin.github.io/simons-arcade/sextinction/) |
+<p align="center">
+  <a href="https://ygurin.github.io/simons-arcade/">
+    <img src="images/play-button.svg" alt="Play Simon's Arcade" width="260">
+  </a>
+</p>
 
 Play with a keyboard and mouse, or with the on-screen buttons on a phone. On Android, press **Enter mobile mode** to play sideways in full screen. On a computer, click the game once if it doesn't respond to the keys.
 
