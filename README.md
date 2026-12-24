@@ -1,10 +1,10 @@
-# Simon's Arcade
+# Simon's New Cassette
 
 A collection of two flash games my friend Simon made during his years in college, gathered in one place so they can be played and enjoyed again.
 
 <p align="center">
-  <a href="https://ygurin.github.io/simons-arcade/">
-    <img src="images/play-button.svg" alt="Play Simon's Arcade" width="260">
+  <a href="https://ygurin.github.io/simons-new-cassette/">
+    <img src="images/play-button.svg" alt="Play Simon's New Cassette" width="316">
   </a>
 </p>
 
@@ -16,11 +16,11 @@ Play with a keyboard and mouse, or with the on-screen buttons on a phone. On And
   <img src="images/33mhz-cassette-tape.png" alt="The cassette tape from 33MHz" width="400">
 </p>
 
-[![33MHz gameplay: a neon-outlined level lined with red mines](images/33mhz-lvl-1.png)](https://ygurin.github.io/simons-arcade/33mhz/)
+[![33MHz gameplay: a neon-outlined level lined with red mines](images/33mhz-lvl-1.png)](https://ygurin.github.io/simons-new-cassette/33mhz/)
 
 A platformer where you can turn gravity upside down. Walk on the ceiling, avoid the red mines, and collect keys to open the doors while the timer runs.
 
-**[▶ Play 33MHz](https://ygurin.github.io/simons-arcade/33mhz/)**
+**[▶ Play 33MHz](https://ygurin.github.io/simons-new-cassette/33mhz/)**
 
 | Key | Touch | Action |
 |---|---|---|
@@ -35,11 +35,11 @@ A platformer where you can turn gravity upside down. Walk on the ceiling, avoid 
   <img src="images/sextinction-menu.png" alt="The SEXtinction main menu" width="400">
 </p>
 
-[![SEXtinction gameplay: a level of blue blocks in front of icebergs](images/sextinction-gameplay.png)](https://ygurin.github.io/simons-arcade/sextinction/)
+[![SEXtinction gameplay: a level of blue blocks in front of icebergs](images/sextinction-gameplay.png)](https://ygurin.github.io/simons-new-cassette/sextinction/)
 
 A puzzle platformer about a species on the brink of extinction. You control two characters at once with the same keys, but they don't always move the same way: some walk in the opposite direction, and some live upside down. Use the level and its portals to bring the pair together.
 
-**[▶ Play SEXtinction](https://ygurin.github.io/simons-arcade/sextinction/)**
+**[▶ Play SEXtinction](https://ygurin.github.io/simons-new-cassette/sextinction/)**
 
 | Control | Touch | Action |
 |---|---|---|
